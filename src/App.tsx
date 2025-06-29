@@ -45,7 +45,7 @@ function App() {
               <div className="text-center mb-12">
                 <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
                   Transform Documents into
-                  <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"> Smart Notes</span>
+                  <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"> Smart Notes!!</span>
                 </h1>
                 <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                   Upload your PDFs and presentations and let our AI create beautifully structured, 
